@@ -10,6 +10,11 @@ const nextConfig: NextConfig = {
         destination: '/login',
         permanent: false,
       },
+      {
+        source: '/dashboard',
+        destination: '/dashboard/overview',
+        permanent: false,
+      },
     ]
   },
 };
