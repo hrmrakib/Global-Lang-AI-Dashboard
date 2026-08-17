@@ -89,3 +89,25 @@ export const faqData = [
     answer: 'GlobalLang AI currently supports English, Arabic, French, Spanish, and Hindi, with more languages coming soon.',
   },
 ];
+
+export const notificationsData = [
+  { id: '1', title: 'Change Profile Picture', time: '2mn' },
+  { id: '2', title: 'A user upgraded to the Premium plan.', time: '2mn' },
+  { id: '3', title: 'User account has been suspended.', time: '2mn' },
+  { id: '4', title: 'I translation service is running normally.', time: '2mn' },
+  { id: '5', title: 'New support ticket received.', time: '2mn' },
+  { id: '6', title: 'Daily active users increased by 12%.', time: '2mn' },
+];
+
+export const dailyLessonsData = Array(3).fill(null).map((_, i) => ({
+  id: i.toString(),
+  thumbnail: 'https://images.unsplash.com/photo-1573164713988-8665fc963095?w=500&q=80',
+  title: 'Business Meeting Etiquette',
+  category: 'Advanced',
+  duration: '25 mins',
+  status: 'Not Started',
+  objectives: [
+    'Formal vs. Informal address protocols',
+    'Interrupting and asking for clarity gracefully'
+  ]
+}));

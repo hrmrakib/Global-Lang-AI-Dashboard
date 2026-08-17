@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { LayoutDashboard, Users, Cpu, LifeBuoy, CreditCard, LogOut, List, FileText } from 'lucide-react';
+import { LayoutDashboard, Users, Cpu, LifeBuoy, CreditCard, LogOut, List, FileText, Video } from 'lucide-react';
 import { Logo } from '../ui/Logo';
 import { cn } from '@/lib/utils';
 
@@ -11,6 +11,7 @@ const navItems = [
   { name: 'Overview', href: '/dashboard/overview', icon: LayoutDashboard },
   { name: 'Users', href: '/dashboard/users', icon: Users },
   { name: 'Ai Model', href: '/dashboard/ai-model', icon: Cpu },
+  { name: 'Daily Lesson', href: '/dashboard/daily-lesson', icon: Video },
   { name: 'Support', href: '/dashboard/support', icon: LifeBuoy },
   { name: 'Revenue', href: '/dashboard/revenue', icon: CreditCard },
   { name: 'FAQ', href: '/dashboard/faq', icon: List },
